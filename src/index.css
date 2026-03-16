@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 98%;
+    --foreground: 0 0% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 10%;
+
+    --primary: 146 97% 39%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 145 15% 93%;
+    --secondary-foreground: 145 80% 24%;
+
+    --muted: 0 0% 95%;
+    --muted-foreground: 0 0% 45%;
+
+    --accent: 145 80% 24%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 90%;
+    --input: 0 0% 90%;
+    --ring: 146 97% 39%;
+
+    --radius: 0.75rem;
+
+    --chart-1: 146 97% 39%;
+    --chart-2: 145 80% 24%;
+    --chart-3: 200 70% 50%;
+    --chart-4: 35 90% 55%;
+    --chart-5: 280 60% 55%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 0 0% 10%;
+    --sidebar-primary: 146 97% 39%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 145 15% 93%;
+    --sidebar-accent-foreground: 145 80% 24%;
+    --sidebar-border: 0 0% 90%;
+    --sidebar-ring: 146 97% 39%;
+  }
+
+  .dark {
+    --background: 0 0% 4%;
+    --foreground: 0 0% 95%;
+
+    --card: 0 0% 7%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 0 0% 7%;
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 146 97% 39%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 145 20% 12%;
+    --secondary-foreground: 146 60% 70%;
+
+    --muted: 0 0% 12%;
+    --muted-foreground: 0 0% 55%;
+
+    --accent: 146 70% 30%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 15%;
+    --input: 0 0% 15%;
+    --ring: 146 97% 39%;
+
+    --chart-1: 146 97% 45%;
+    --chart-2: 145 60% 40%;
+    --chart-3: 200 70% 55%;
+    --chart-4: 35 90% 60%;
+    --chart-5: 280 60% 60%;
+
+    --sidebar-background: 0 0% 5%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 146 97% 39%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 145 20% 12%;
+    --sidebar-accent-foreground: 146 60% 70%;
+    --sidebar-border: 0 0% 15%;
+    --sidebar-ring: 146 97% 39%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Space Grotesk', sans-serif;
+  }
+}
